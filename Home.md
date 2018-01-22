@@ -19,5 +19,5 @@ These are the available commands (the prefix `cf` is the used handle, you can us
 `cf why`: Returns the message "Because of you" and a link the Kelly Clarkson's same-named song. *I'm considering replacing this with the [42 meme](http://knowyourmeme.com/memes/the-answer-to-life-the-universe-and-everything)*  
 `cf good bot`: Thanks you for being nice  
 `cf Thanks` or `cf Thank you`: Returns "You're welcome."  
-`cf shrug`: Returns the shrug emoji.  
+**DISABLED** `cf shrug`: Returns the shrug emoji.  
 `cf kappa gif`: Returns a spinning kappa *Maybe I'll replace that with `kappa.gif`*  

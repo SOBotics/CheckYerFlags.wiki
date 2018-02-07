@@ -4,6 +4,7 @@
 These handles can be used to interact with the bot:
 - `cf`
 - `cyf`
+- `CheckYerFlags`
 - `@cf`
 - `@cyf`
 - `@CheckYerFlags`
@@ -16,7 +17,7 @@ These are the available commands (the prefix `cf` is the used handle, you can us
 `cf status mine`: Return the status to your next flag rank (e.g. 20 helpful flags to get 1234). *This response is just hardcoded by now*  
 `cf status <userid>`: Return the status the specified user needs to reach the next flag rank (e.g. 20 helpful flags to get 1234). *This response is just hardcoded by now*  
 `cf status <userid>`: Says that Batty isn't worth a rank because of a SOBotics meta joke about links. The conversation to understand the joke is linked in the response.  
-`cf why`: Returns the message "Because of you" and a link the Kelly Clarkson's same-named song. *I'm considering replacing this with the [42 meme](http://knowyourmeme.com/memes/the-answer-to-life-the-universe-and-everything)*  
+`cf why`: Returns the message "Because of you" and a link the Kelly Clarkson's same-named song.
 `cf good bot`: Thanks you for being nice  
 `cf Thanks` or `cf Thank you`: Returns "You're welcome."  
 `cf shrug`: Returns the shrug emoji.

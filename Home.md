@@ -19,7 +19,7 @@ These are the available commands (the ping handle `@CheckYerFlags` is only used 
 `cf status Batty`: Says that Batty isn't worth a rank because of a SOBotics meta joke about links. The conversation to understand the joke is linked in the response.  
 `cf quota`: Remaining StackExchange API quota. Used to validate user IDs before checking their flags (only with the `cf status <userid>` command) to reduce unnecessary requests.  
 `cf welcome`: Posts some introduction for new users
-`cf why`: Returns the message "Because of you" and a link the Kelly Clarkson's same-named song.
+`cf why`: Returns the message "Because of you" and a link the Kelly Clarkson's same-named song.  
 `cf good bot`: Thanks you for being nice  
 `cf Thanks` or `cf Thank you`: Returns "You're welcome."  
 `cf shrug`: Returns the shrug emoji.  

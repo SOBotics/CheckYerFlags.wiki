@@ -12,8 +12,7 @@ These handles can be used to interact with the bot:
 ## Commands
 These are the available commands (the ping handle `@CheckYerFlags` is only used as an example, you can use another if you like to):
 
-`cf alive`: Returns which instance is running for this room. No response means the bot is not active.  
-`cf say <message>`: Says the content of `<message>`This compatible with other bots and can be used in [ping cycles](https://chat.stackoverflow.com/rooms/111347/conversation/mass-ping-cycle)  
+`cf alive`: Returns which instance is running for this room. No response means the bot is not active or has crashed. Ping `@chade_` in chat if that happened.  
 `cf status mine`: Return the status to your next flag rank (e.g. 20 helpful flags to get 1234). *This response is just hardcoded by now*  
 `cf status <userid>`: Return the status the specified user needs to reach the next flag rank (e.g. 20 helpful flags to get 1234). *This response is just hardcoded by now*  
 `cf status Batty`: Says that Batty isn't worth a rank because of a SOBotics meta joke about links. The conversation to understand the joke is linked in the response.  

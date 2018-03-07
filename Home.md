@@ -1,5 +1,7 @@
 # Welcome to the FlaggersHall wiki!
 
+**Note:** This page will be moved to the docs soon.
+
 ## Handles
 These handles can be used to interact with the bot:
 - `cf`

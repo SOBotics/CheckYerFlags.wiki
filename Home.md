@@ -1,1 +1,1 @@
-Please see the docs on https://checkyerflags.sobotics.com
+Please see the docs on https://checkyerflags.sobotics.org
